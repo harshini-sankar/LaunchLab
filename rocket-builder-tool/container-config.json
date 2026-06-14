@@ -1,0 +1,16 @@
+{
+  "temporaryCsp": {
+    "CONNECT_SRC": [
+      "https://fonts.googleapis.com",
+      "https://fonts.gstatic.com"
+    ],
+    "STYLE_SRC": [
+      "https://fonts.googleapis.com",
+      "https://fonts.gstatic.com"
+    ],
+    "FONT_SRC": [
+      "https://fonts.gstatic.com",
+      "https://fonts.googleapis.com"
+    ]
+  }
+}

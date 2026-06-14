@@ -1,0 +1,3 @@
+2026-04-11 17:58:55,588 [INFO] Starting JVM with OpenRocket JAR: C:\Users\harsh\Desktop\Harshini\lahacksX-rocketsimplatform\OpenRocket.jar
+2026-04-11 17:58:56,786 [INFO] JVM started successfully.
+2026-04-11 17:58:57,362 [ERROR] Failed to initialise OpenRocket: Failed to import 'net.sf'
